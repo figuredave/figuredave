@@ -1,5 +1,6 @@
 # Loner (figuredave)
 System design for logical people.
+![The Front Door](front-door.png)
 
 
 ![The Jacket](jacket-emblem.png)
