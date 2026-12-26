@@ -1,4 +1,6 @@
 # Loner (figuredave)
+System design for logical people.
+
 
 ![The Jacket](jacket-emblem.png)
 
@@ -23,5 +25,6 @@ Everything here is real code from that working system, written in plain words on
 - [Never-Twice Bank](https://github.com/figuredave/never-twice-bank) — a content bank that refuses duplicates by record
 - [Proof Pack Builder](https://github.com/figuredave/proof-pack-builder) — packs the screenshot proof behind a claim, stamped with address and time
 - [Profile Doctor](https://github.com/figuredave/profile-doctor) — reads your public profile pages with cold eyes and flags what a stranger can't see
+- The Cosplay — my logic in a jacket: https://github.com/figuredave/the-cosplay
 
 — Loner
